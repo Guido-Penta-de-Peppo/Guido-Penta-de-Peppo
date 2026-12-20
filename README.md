@@ -5,10 +5,10 @@ Researcher in Applied Geophysics · DICEA, Sapienza University of Rome
 
 ## Journal articles (first author)
 
-- Penta de Peppo, G., Cercato, M., De Donno, G. (2026). **Petrophysical joint inversion of electrical and seismic tomographic data including shear waves**. *Geophysical Journal International*, 247(3), ggag381. [DOI](https://doi.org/10.1093/gji/ggag381) · [files](https://github.com/Guido-Penta-de-Peppo/publications/tree/main/2026_GJI_Petrophysical-joint-inversion-shear-waves) · [data](https://github.com/Guido-Penta-de-Peppo/Petrophysical-joint-data) · [Zenodo](https://doi.org/10.5281/zenodo.XXXXXXX)
+- Penta de Peppo, G., Cercato, M., De Donno, G. (2026). **Petrophysical joint inversion of electrical and seismic tomographic data including shear waves**. *Geophysical Journal International*, 247(3), ggag381. [DOI](https://doi.org/10.1093/gji/ggag381) · [files](https://github.com/Guido-Penta-de-Peppo/publications/tree/main/2026_GJI_Petrophysical-joint-inversion-shear-waves) · [data](https://github.com/Guido-Penta-de-Peppo/Petrophysical-joint-data) · [Zenodo](https://doi.org/10.5281/zenodo.25449469)
 - Penta de Peppo, G., Cercato, M., De Donno, G. (2026). **Petrophysical joint inversion of seismic refraction, resistivity, and time-domain induced polarization tomographic data for quantitative imaging of coastal aquifers**. *Geophysics*, 91(2), K1–K15. [DOI](https://doi.org/10.1190/geo-2024-0857) · [files](https://github.com/Guido-Penta-de-Peppo/publications/tree/main/2026_Geophysics_Petrophysical-joint-inversion-TDIP)
-- Penta de Peppo, G., Cercato, M., De Donno, G. (2025). **Optimizing Geophysical Inversion: Versatile Regularization and Prior Integration Strategies for Electrical and Seismic Tomographic Data**. *Geosciences*, 15(7), 274. [DOI](https://doi.org/10.3390/geosciences15070274) · [files](https://github.com/Guido-Penta-de-Peppo/publications/tree/main/2025_Geosciences_Optimizing-geophysical-inversion) · [data](https://github.com/Guido-Penta-de-Peppo/Optimizing-Geophysical-Inversion-data) · [Zenodo](https://doi.org/10.5281/zenodo.XXXXXXX)
-- Penta de Peppo, G., Cercato, M., De Donno, G. (2024). **Cross-gradient joint inversion and clustering of ERT and SRT data on structured meshes incorporating topography**. *Geophysical Journal International*, 239(2), 1155–1169. [DOI](https://doi.org/10.1093/gji/ggae326) · [files](https://github.com/Guido-Penta-de-Peppo/publications/tree/main/2024_GJI_Cross-gradient-joint-inversion-clustering) · [data](https://github.com/Guido-Penta-de-Peppo/Structural-joint-data) · [Zenodo](https://doi.org/10.5281/zenodo.XXXXXXX)
+- Penta de Peppo, G., Cercato, M., De Donno, G. (2025). **Optimizing Geophysical Inversion: Versatile Regularization and Prior Integration Strategies for Electrical and Seismic Tomographic Data**. *Geosciences*, 15(7), 274. [DOI](https://doi.org/10.3390/geosciences15070274) · [files](https://github.com/Guido-Penta-de-Peppo/publications/tree/main/2025_Geosciences_Optimizing-geophysical-inversion) · [data](https://github.com/Guido-Penta-de-Peppo/Optimizing-Geophysical-Inversion-data) · [Zenodo](https://doi.org/10.5281/zenodo.25449164)
+- Penta de Peppo, G., Cercato, M., De Donno, G. (2024). **Cross-gradient joint inversion and clustering of ERT and SRT data on structured meshes incorporating topography**. *Geophysical Journal International*, 239(2), 1155–1169. [DOI](https://doi.org/10.1093/gji/ggae326) · [files](https://github.com/Guido-Penta-de-Peppo/publications/tree/main/2024_GJI_Cross-gradient-joint-inversion-clustering) · [data](https://github.com/Guido-Penta-de-Peppo/Structural-joint-data) · [Zenodo](https://doi.org/10.5281/zenodo.25447873)
 
 ## Journal articles (co-author)
 
@@ -25,7 +25,7 @@ Researcher in Applied Geophysics · DICEA, Sapienza University of Rome
 
 | Repository | Content |
 |---|---|
-| [publications](https://github.com/Guido-Penta-de-Peppo/publications) | One folder per article: PDF, high-resolution figures, BibTeX |
+| [publications](https://github.com/Guido-Penta-de-Peppo/publications) | One folder per article: summary, PDF, BibTeX |
 | [Petrophysical-joint-data](https://github.com/Guido-Penta-de-Peppo/Petrophysical-joint-data) | Data of the GJI 2026 article |
 | [Optimizing-Geophysical-Inversion-data](https://github.com/Guido-Penta-de-Peppo/Optimizing-Geophysical-Inversion-data) | Data of the Geosciences 2025 article |
 | [Structural-joint-data](https://github.com/Guido-Penta-de-Peppo/Structural-joint-data) | Data of the GJI 2024 article |
